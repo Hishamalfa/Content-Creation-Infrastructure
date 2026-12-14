@@ -1,0 +1,32 @@
+# مفاتيح وأسرار: ممنوع أي حاجة من دي تتدخل المستودع
+.env
+.env.*
+*.pem
+*.key
+secrets/
+credentials*.json
+
+# مخرجات وملفات كبيرة (فيديو وصوت وموديلات)
+output/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.onnx
+*.safetensors
+*.ckpt
+*.pt
+
+# ملفات بايثون المؤقتة
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ملفات النظام والمحرر
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
